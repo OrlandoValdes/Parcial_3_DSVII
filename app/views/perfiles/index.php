@@ -8,7 +8,7 @@
           rel="stylesheet">
 </head>
 <body>
-
+<?php include __DIR__ . '/../layout/navbar.php'; ?>
 <div class="container mt-4">
 
     <div class="d-flex justify-content-between mb-3">
